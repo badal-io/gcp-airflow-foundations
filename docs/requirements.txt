@@ -1,11 +1,11 @@
-apache-airflow==2.2.2
+apache-airflow==3.2.1rc1
 
 dacite==1.5.1
-pydantic==1.8.2
+pydantic==1.10.13
 pyyaml==5.4.1
-wheel==0.36.2
-black==19.10b0
-pytest>=5.2.1
+wheel==0.38.1
+black==26.3.1
+pytest>=9.0.3
 pytest-testconfig>=0.2.0
 configparser>=3.5.0
 pytest-mock>=3.3.1
@@ -18,16 +18,16 @@ croniter>=1.0.15
 facebook-business>=6.0.2
 
 google-cloud-bigquery==2.28.1
-pyarrow==4.0.1
+pyarrow==14.0.1
 facebook-business>=6.0.2
 
 apache-airflow-providers-salesforce==1.0.0
 apache-airflow-providers-apache-beam==3.1.0
 
 apache-airflow-providers-facebook==2.1.0
-pyarrow==4.0.1
-apache-airflow-providers-google==6.0.0
-pyopenssl==20.0.1
+pyarrow==14.0.1
+apache-airflow-providers-google==22.0.0
+pyopenssl==26.0.0
 google-ads==14.0.0
 google-api-core[grpc,grpcgcp]==1.31.3
 google-api-python-client==1.12.8
@@ -60,6 +60,6 @@ google-cloud-videointelligence==1.16.1
 google-cloud-vision==1.0.0
 google-cloud-workflows==1.2.1
 grpcio-gcp==0.2.2
-httpx==0.19.0
+httpx==0.28.1
 json-merge-patch==0.2
 pandas-gbq==0.14.1
